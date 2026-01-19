@@ -1,0 +1,17 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto&display=swap");
+@import "tailwindcss";
+
+.event-box {
+  @apply border-2 p-4 md:p-4 lg:p-6 rounded-md hover:shadow-lg shadow-[#EEEEEE] bg-[#393E46];
+}
+
+@theme {
+  /* h1 */
+  --font-bn: "Bebas Neue", sans-serif;
+
+  /* h2 */
+  --font-dm: "DM Sans", sans-serif;
+
+  /* body */
+  --font-ft: "Figtree", sans-serif;
+}
